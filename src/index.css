@@ -1,0 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+@import "tailwindcss";
+@plugin "daisyui";
+@utility flex-center{
+  @apply flex items-center justify-center;
+}
+body{
+  @apply text-base text-[#627382] bg-[#F5F5F5];
+  font-family: "Inter", sans-serif;
+}
+.container{
+  @apply mx-auto px-6 lg:px-3.75 sm:px-8 md:px-7 md:max-w-full lg:max-w-[1000px] xl:max-w-[1260px] 2xl:max-w-[1470px];
+}
+html{
+  @apply text-[3.45vw] sm:text-[100%] md:text-[100%] lg:text-[75%] xl:text-[90%] 2xl:text-[100%]
+}
+.input{
+    @apply w-full;
+}
+button,
+a {
+    cursor: pointer;
+}
+.menu-open{
+  @apply transition-all duration-300 block fixed top-0 left-0 bg-white w-full h-full -z-10 text-center pt-40 space-y-5 text-xl;
+}
+.active{
+  @apply text-[#632ee3]
+}

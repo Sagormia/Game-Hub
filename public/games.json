@@ -1,0 +1,122 @@
+[
+    {
+        "id": "1",
+        "title": "PUBG: Battlegrounds",
+        "coverPhoto": "https://cdn.cloudflare.steamstatic.com/steam/apps/578080/header.jpg",
+        "category": "Battle Royale",
+        "downloadLink": "https://www.pubgmobile.com/",
+        "description": "PUBG Mobile is a thrilling battle royale where players fight to be the last one standing.",
+        "ratings": "4.5",
+        "developer": "Krafton"
+    },
+    {
+        "id": "2",
+        "title": "Call of Duty: Modern Warfare III",
+        "coverPhoto": "https://cdn.cloudflare.steamstatic.com/steam/apps/1938090/header.jpg",
+        "category": "FPS",
+        "downloadLink": "https://www.callofduty.com/",
+        "description": "COD MW3 brings iconic multiplayer battles and a cinematic campaign experience.",
+        "ratings": "4.6",
+        "developer": "Activision"
+    },
+    {
+        "id": "3",
+        "title": "GTA V",
+        "coverPhoto": "https://cdn.cloudflare.steamstatic.com/steam/apps/271590/header.jpg",
+        "category": "Open World",
+        "downloadLink": "https://www.rockstargames.com/gta-v",
+        "description": "Grand Theft Auto V offers open-world freedom with action, story, and chaos in Los Santos.",
+        "ratings": "4.2",
+        "developer": "Rockstar Games"
+    },
+    {
+        "id": "4",
+        "title": "Elden Ring",
+        "coverPhoto": "https://cdn.cloudflare.steamstatic.com/steam/apps/1245620/header.jpg",
+        "category": "Action RPG",
+        "downloadLink": "https://en.bandainamcoent.eu/elden-ring/elden-ring",
+        "description": "Explore the vast world of the Lands Between and forge your legend as the Tarnished.",
+        "ratings": "4.1",
+        "developer": "FromSoftware"
+    },
+    {
+        "id": "5",
+        "title": "God of War",
+        "coverPhoto": "https://cdn.cloudflare.steamstatic.com/steam/apps/1593500/header.jpg",
+        "category": "Action Adventure",
+        "downloadLink": "https://www.playstation.com/en-us/god-of-war/",
+        "description": "Kratos and Atreus embark on an emotional journey through Norse mythology.",
+        "ratings": "3.9",
+        "developer": "Santa Monica Studio"
+    },
+    {
+        "id": "6",
+        "title": "Counter-Strike 2",
+        "coverPhoto": "https://cdn.cloudflare.steamstatic.com/steam/apps/730/header.jpg",
+        "category": "FPS",
+        "downloadLink": "https://store.steampowered.com/app/730/CounterStrike_2/",
+        "description": "CS2 redefines competitive FPS with realistic visuals and new gameplay mechanics.",
+        "ratings": "4.7",
+        "developer": "Valve"
+    },
+    {
+        "id": "7",
+        "title": "The Witcher 3: Wild Hunt",
+        "coverPhoto": "https://cdn.cloudflare.steamstatic.com/steam/apps/292030/header.jpg",
+        "category": "RPG",
+        "downloadLink": "https://thewitcher.com/en/witcher3",
+        "description": "Become Geralt of Rivia, a monster hunter in a morally complex fantasy world.",
+        "ratings": "4.2",
+        "developer": "CD Projekt Red"
+    },
+    {
+        "id": "8",
+        "title": "Apex Legends",
+        "coverPhoto": "https://cdn.cloudflare.steamstatic.com/steam/apps/1172470/header.jpg",
+        "category": "Battle Royale",
+        "downloadLink": "https://www.ea.com/games/apex-legends",
+        "description": "Apex Legends is a fast-paced battle royale featuring unique heroes and abilities.",
+        "ratings": "4.5",
+        "developer": "Respawn Entertainment"
+    },
+    {
+        "id": "9",
+        "title": "Red Dead Redemption 2",
+        "coverPhoto": "https://cdn.cloudflare.steamstatic.com/steam/apps/1174180/header.jpg",
+        "category": "Open World",
+        "downloadLink": "https://www.rockstargames.com/reddeadredemption2",
+        "description": "Live the outlaw life of Arthur Morgan across the stunning world of the American West.",
+        "ratings": "4.9",
+        "developer": "Rockstar Games"
+    },
+    {
+        "id": "10",
+        "title": "Cyberpunk 2077",
+        "coverPhoto": "https://cdn.cloudflare.steamstatic.com/steam/apps/1091500/header.jpg",
+        "category": "Action RPG",
+        "downloadLink": "https://www.cyberpunk.net/",
+        "description": "Explore the futuristic Night City as V, a mercenary seeking immortality.",
+        "ratings": "4.3",
+        "developer": "CD Projekt Red"
+    },
+    {
+        "id": "11",
+        "title": "Resident Evil 4 Remake",
+        "coverPhoto": "https://cdn.cloudflare.steamstatic.com/steam/apps/2050650/header.jpg",
+        "category": "Horror Action",
+        "downloadLink": "https://www.residentevil.com/re4/",
+        "description": "Leon S. Kennedy returns in this modern reimagining of the classic horror masterpiece.",
+        "ratings": "4.8",
+        "developer": "Capcom"
+    },
+    {
+        "id": "12",
+        "title": "Valorant",
+        "coverPhoto": "https://cdn.cloudflare.steamstatic.com/steam/apps/2239540/header.jpg",
+        "category": "FPS",
+        "downloadLink": "https://playvalorant.com/",
+        "description": "Tactical 5v5 shooter blending precise gunplay with unique agent abilities.",
+        "ratings": "4.6",
+        "developer": "Riot Games"
+    }
+]
